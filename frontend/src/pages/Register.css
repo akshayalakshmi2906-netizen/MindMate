@@ -1,0 +1,134 @@
+
+.register-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 35px 20px;
+  background:
+    radial-gradient(circle at 10% 10%, var(--accent), transparent 35%),
+    radial-gradient(circle at 90% 90%, color-mix(in srgb, var(--secondary) 20%, transparent), transparent 35%),
+    var(--background);
+}
+
+.register-card {
+  width: 100%;
+  max-width: 490px;
+  padding: 38px 42px;
+  text-align: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 25px;
+  box-shadow: var(--shadow);
+  animation: loginAppear 0.7s ease both;
+}
+
+.register-brand-icon {
+  font-size: 45px;
+  margin-bottom: 8px;
+}
+
+.register-logo {
+  color: var(--primary);
+  font-size: 34px;
+  font-weight: 800;
+  margin: 0 0 18px;
+}
+
+.register-card h2 {
+  color: var(--text);
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.register-subtitle {
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.register-form-group {
+  text-align: left;
+  margin-bottom: 18px;
+}
+
+.register-form-group label {
+  display: block;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 9px;
+}
+
+.register-form-group input {
+  width: 100%;
+  padding: 14px 16px;
+  color: var(--text);
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  outline: none;
+  font-size: 15px;
+  transition: all 0.25s ease;
+}
+
+.register-form-group input::placeholder {
+  color: var(--text-muted);
+}
+
+.register-form-group input:focus {
+  background: var(--surface);
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--primary) 15%, transparent);
+}
+
+.register-submit {
+  width: 100%;
+  padding: 15px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 12px;
+  background: var(--primary);
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+:root[data-theme="dark"] .register-submit {
+  color: #142431;
+}
+
+.register-submit:hover {
+  background: var(--primary-hover);
+  transform: translateY(-3px);
+  box-shadow: var(--card-shadow);
+}
+
+.register-switch {
+  color: var(--text-muted);
+  margin-top: 24px;
+  font-size: 14px;
+}
+
+.register-switch button {
+  margin-left: 6px;
+  padding: 4px;
+  border: none;
+  background: transparent;
+  color: var(--secondary);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.register-switch button:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 520px) {
+  .register-card {
+    padding: 30px 22px;
+  }
+}

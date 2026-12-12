@@ -1,0 +1,455 @@
+
+.memory-page {
+  min-height: 100vh;
+  padding-bottom: 50px;
+  background: var(--background);
+  color: var(--text);
+}
+
+.memory-header {
+  min-height: 85px;
+  padding: 16px 6%;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.memory-header-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.memory-header-title > span {
+  font-size: 34px;
+}
+
+.memory-header-title h2 {
+  margin: 0;
+  font-size: 21px;
+}
+
+.memory-header-title p {
+  margin: 4px 0 0;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.memory-back-btn {
+  padding: 10px 15px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface-soft);
+  color: var(--text);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.memory-back-btn:hover {
+  border-color: var(--secondary);
+  transform: translateY(-2px);
+}
+
+.memory-content {
+  width: min(1100px, 90%);
+  margin: 35px auto;
+}
+
+.memory-welcome {
+  min-height: 220px;
+  padding: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-radius: 22px;
+  color: white;
+  background: linear-gradient(120deg, #2878ad, #269b83);
+  box-shadow: var(--shadow);
+}
+
+.memory-label {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  opacity: 0.9;
+}
+
+.memory-welcome h1 {
+  margin: 12px 0;
+  font-size: clamp(25px, 4vw, 36px);
+}
+
+.memory-welcome p {
+  max-width: 560px;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+.memory-welcome-icon {
+  font-size: 75px;
+  animation: memoryFloat 3s ease-in-out infinite;
+}
+
+.memory-section-title {
+  margin: 38px 0 20px;
+  font-size: 23px;
+}
+
+.memory-game-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.memory-game-card {
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 300px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: var(--card-shadow);
+  transition: 0.3s ease;
+}
+
+.memory-game-card:hover {
+  transform: translateY(-7px);
+  border-color: var(--secondary);
+  box-shadow: var(--shadow);
+}
+
+.game-icon {
+  width: 62px;
+  height: 62px;
+  display: grid;
+  place-items: center;
+  border-radius: 18px;
+  background: var(--surface-soft);
+  font-size: 32px;
+  margin-bottom: 17px;
+}
+
+.game-level {
+  color: var(--secondary);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.memory-game-card h3 {
+  margin: 10px 0;
+  font-size: 19px;
+}
+
+.memory-game-card p {
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1.7;
+  flex: 1;
+}
+
+.memory-game-btn {
+  width: 100%;
+  padding: 13px 18px;
+  border: none;
+  border-radius: 11px;
+  background: var(--primary);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.memory-game-btn:hover {
+  background: var(--primary-hover);
+  transform: translateY(-2px);
+}
+
+.memory-tip {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 30px;
+  padding: 18px 22px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface-soft);
+}
+
+.memory-tip > span {
+  font-size: 27px;
+}
+
+.memory-tip p {
+  margin: 0;
+  color: var(--text-muted);
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.memory-play-card {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 35px;
+  text-align: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  box-shadow: var(--shadow);
+  animation: memoryAppear 0.4s ease;
+}
+
+.memory-play-card > .memory-back-btn {
+  display: block;
+  margin-bottom: 25px;
+}
+
+.memory-play-card > .game-icon {
+  margin: 0 auto 15px;
+}
+
+.memory-play-card h1 {
+  font-size: 27px;
+  margin: 12px 0;
+}
+
+.game-instruction {
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-bottom: 28px;
+}
+
+.sequence-display,
+.word-display {
+  margin: 25px 0;
+  padding: 25px;
+  border-radius: 16px;
+  background: var(--surface-soft);
+}
+
+.sequence-display p,
+.word-display p {
+  color: var(--text-muted);
+}
+
+.sequence-numbers {
+  padding: 25px 5px;
+  font-size: clamp(27px, 6vw, 42px);
+  font-weight: 800;
+  letter-spacing: 8px;
+  color: var(--primary);
+}
+
+.memory-countdown {
+  font-size: 13px;
+}
+
+.word-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.word-list span {
+  padding: 12px 18px;
+  border-radius: 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-weight: 700;
+}
+
+.memory-play-card form {
+  text-align: left;
+  margin-top: 25px;
+}
+
+.memory-play-card form label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.memory-answer-input {
+  width: 100%;
+  min-height: 48px;
+  padding: 13px 15px;
+  margin-bottom: 17px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--background);
+  color: var(--text);
+  font-size: 16px;
+}
+
+.memory-answer-input:focus {
+  outline: 2px solid var(--secondary);
+  border-color: var(--secondary);
+}
+
+.memory-word-input {
+  min-height: 110px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+.memory-result {
+  margin: 20px 0;
+  padding: 17px;
+  border-radius: 12px;
+  background: var(--surface-soft);
+  border: 1px solid var(--secondary);
+  color: var(--text);
+  line-height: 1.7;
+  font-weight: 600;
+}
+
+.memory-result p {
+  margin-bottom: 0;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.memory-secondary-btn {
+  margin-top: 15px;
+  padding: 12px 20px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface-soft);
+  color: var(--text);
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.memory-secondary-btn:hover {
+  border-color: var(--secondary);
+  transform: translateY(-2px);
+}
+
+.matching-stats {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 20px 0;
+  color: var(--text-muted);
+  font-weight: 700;
+}
+
+.matching-grid {
+  max-width: 420px;
+  margin: 25px auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.matching-card {
+  aspect-ratio: 1;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--primary);
+  color: white;
+  font-size: 30px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.matching-card:hover:not(:disabled) {
+  transform: scale(1.05);
+}
+
+.matching-card.flipped {
+  background: var(--surface-soft);
+  color: var(--text);
+  border-color: var(--secondary);
+}
+
+.matching-card:disabled {
+  cursor: default;
+  opacity: 1;
+}
+
+:root[data-theme="dark"] .memory-welcome {
+  background: linear-gradient(120deg, #244f69, #236b62);
+}
+
+:root[data-theme="dark"] .memory-game-btn {
+  color: #142431;
+}
+
+@keyframes memoryFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes memoryAppear {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 800px) {
+  .memory-game-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 550px) {
+  .memory-header {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .memory-content {
+    width: 92%;
+  }
+
+  .memory-welcome {
+    padding: 25px;
+  }
+
+  .memory-welcome-icon {
+    font-size: 45px;
+  }
+
+  .memory-game-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .memory-play-card {
+    padding: 22px 16px;
+  }
+
+  .matching-grid {
+    gap: 8px;
+  }
+
+  .matching-card {
+    font-size: 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .memory-welcome-icon,
+  .memory-play-card {
+    animation: none;
+  }
+
+  .memory-game-card,
+  .memory-game-btn,
+  .matching-card {
+    transition: none;
+  }
+}

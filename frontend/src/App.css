@@ -1,0 +1,105 @@
+
+/* =================================
+   MINDMATE GLOBAL DESIGN SYSTEM
+================================= */
+
+:root {
+  font-family: "Inter", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  --primary: #2878ad;
+  --primary-hover: #1c628f;
+  --secondary: #269b83;
+  --accent: #d9edf4;
+
+  --background: #f1f6fa;
+  --surface: #ffffff;
+  --surface-soft: #eaf1f6;
+  --text: #203548;
+  --text-muted: #657b8d;
+  --border: #dce6ed;
+
+  --success: #25866e;
+  --danger: #c44f58;
+
+  --shadow: 0 12px 35px rgba(38, 73, 101, 0.09);
+  --card-shadow: 0 5px 20px rgba(38, 73, 101, 0.06);
+
+  --radius: 18px;
+  --transition: 0.3s ease;
+}
+
+/* DARK THEME */
+
+:root[data-theme="dark"] {
+  --primary: #77bce5;
+  --primary-hover: #9acfee;
+  --secondary: #72d3b3;
+  --accent: #294a5d;
+
+  --background: #142431;
+  --surface: #203746;
+  --surface-soft: #294453;
+  --text: #edf5fa;
+  --text-muted: #b1c4d1;
+  --border: #3c5665;
+
+  --success: #72d3b3;
+  --danger: #ff9299;
+
+  --shadow: 0 12px 35px rgba(0, 0, 0, 0.22);
+  --card-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* GLOBAL RESET */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: "Inter", sans-serif;
+  background: var(--background);
+  color: var(--text);
+  transition:
+    background var(--transition),
+    color var(--transition);
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  transition:
+    background var(--transition),
+    color var(--transition),
+    transform var(--transition),
+    box-shadow var(--transition);
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--secondary);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: var(--secondary);
+  color: white;
+}
+
+.app-shell {
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--text);
+  transition: background var(--transition), color var(--transition);
+}

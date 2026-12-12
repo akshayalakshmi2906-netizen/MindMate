@@ -1,0 +1,574 @@
+
+/* MAIN PAGE */
+
+.caregiver-page {
+  min-height: 100vh;
+  background: var(--bg, #f4f7fb);
+  color: var(--text, #243047);
+  padding-bottom: 40px;
+  font-family: inherit;
+}
+
+/* HEADER */
+
+.caregiver-header {
+  min-height: 85px;
+  padding: 15px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: var(--card-bg, #ffffff);
+  border-bottom: 1px solid var(--border, #e4eaf2);
+  box-shadow: 0 3px 12px rgba(30, 50, 80, 0.04);
+}
+
+.caregiver-back-btn,
+.caregiver-clear-btn {
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 11px 16px;
+  border-radius: 9px;
+  transition: 0.2s ease;
+}
+
+.caregiver-back-btn {
+  background: #eaf2ff;
+  color: #2763b5;
+}
+
+.caregiver-back-btn:hover {
+  background: #d9e8ff;
+}
+
+.caregiver-brand {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.caregiver-brand-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+  border-radius: 14px;
+  background: #e5f2ff;
+}
+
+.caregiver-brand h1 {
+  margin: 0;
+  font-size: 21px;
+  color: var(--text, #243047);
+}
+
+.caregiver-brand p {
+  margin: 5px 0 0;
+  font-size: 12px;
+  color: var(--muted, #758196);
+}
+
+.caregiver-clear-btn {
+  background: transparent;
+  color: #64748b;
+  border: 1px solid var(--border, #e1e7ef);
+}
+
+.caregiver-clear-btn:hover:not(:disabled) {
+  background: #f0f4fa;
+  color: #2763b5;
+}
+
+.caregiver-clear-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* MAIN CONTENT */
+
+.caregiver-main {
+  width: min(1000px, 92%);
+  margin: 35px auto;
+}
+
+/* WELCOME */
+
+.caregiver-welcome {
+  text-align: center;
+  padding: 25px 15px;
+}
+
+.caregiver-welcome-icon {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 15px;
+  display: grid;
+  place-items: center;
+  font-size: 34px;
+  border-radius: 50%;
+  background: #e6f2ff;
+}
+
+.caregiver-welcome h2 {
+  margin: 0 0 10px;
+  font-size: 27px;
+  color: var(--text, #243047);
+}
+
+.caregiver-welcome p {
+  max-width: 600px;
+  margin: auto;
+  line-height: 1.7;
+  color: var(--muted, #758196);
+  font-size: 14px;
+}
+
+/* SUGGESTIONS */
+
+.caregiver-suggestions {
+  margin: 20px 0 25px;
+}
+
+.caregiver-suggestions h3 {
+  font-size: 16px;
+  margin-bottom: 14px;
+  color: var(--text, #243047);
+}
+
+.caregiver-suggestion-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.caregiver-suggestion-btn {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 15px;
+  border: 1px solid var(--border, #e1e7ef);
+  border-radius: 12px;
+  background: var(--card-bg, #ffffff);
+  color: var(--text, #243047);
+  text-align: left;
+  font-size: 13px;
+  line-height: 1.5;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.caregiver-suggestion-btn span {
+  font-size: 19px;
+}
+
+.caregiver-suggestion-btn:hover:not(:disabled) {
+  border-color: #79a9ec;
+  background: #edf5ff;
+  transform: translateY(-2px);
+}
+
+.caregiver-suggestion-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* CHAT BOX */
+
+.caregiver-chat-box {
+  background: var(--card-bg, #ffffff);
+  border: 1px solid var(--border, #e1e7ef);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 28px rgba(30, 50, 80, 0.06);
+}
+
+.caregiver-chat-heading {
+  padding: 17px 22px;
+  border-bottom: 1px solid var(--border, #e1e7ef);
+  display: flex;
+  align-items: center;
+}
+
+.caregiver-chat-heading > div {
+  display: grid;
+  grid-template-columns: 10px auto;
+  column-gap: 9px;
+  align-items: center;
+}
+
+.caregiver-online-dot {
+  width: 9px;
+  height: 9px;
+  background: #22c55e;
+  border-radius: 50%;
+  grid-row: span 2;
+}
+
+.caregiver-chat-heading strong {
+  font-size: 14px;
+  color: var(--text, #243047);
+}
+
+.caregiver-chat-heading small {
+  color: var(--muted, #758196);
+  font-size: 11px;
+  margin-top: 3px;
+}
+
+/* MESSAGES */
+
+.caregiver-messages {
+  min-height: 300px;
+  max-height: 500px;
+  overflow-y: auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.caregiver-message {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  max-width: 88%;
+}
+
+.caregiver-user-message {
+  align-self: flex-end;
+  flex-direction: row-reverse;
+}
+
+.caregiver-ai-message {
+  align-self: flex-start;
+}
+
+.caregiver-avatar {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #e6f2ff;
+  font-size: 17px;
+}
+
+.caregiver-user-message .caregiver-avatar {
+  background: #e7f7ed;
+}
+
+.caregiver-message-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.caregiver-message-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--muted, #758196);
+}
+
+.caregiver-message-body p {
+  margin: 0;
+  padding: 13px 16px;
+  border-radius: 4px 14px 14px 14px;
+  background: #edf4ff;
+  color: #263b59;
+  font-size: 14px;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.caregiver-user-message .caregiver-message-body p {
+  background: #e8f7ed;
+  color: #24583b;
+  border-radius: 14px 4px 14px 14px;
+}
+
+/* TYPING ANIMATION */
+
+.caregiver-typing {
+  display: flex;
+  gap: 5px;
+  width: fit-content;
+  padding: 15px 18px;
+  background: #edf4ff;
+  border-radius: 5px 14px 14px 14px;
+}
+
+.caregiver-typing span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #4885d4;
+  animation: caregiverTyping 1s infinite ease-in-out;
+}
+
+.caregiver-typing span:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.caregiver-typing span:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+@keyframes caregiverTyping {
+  0%, 60%, 100% {
+    transform: translateY(0);
+    opacity: 0.5;
+  }
+
+  30% {
+    transform: translateY(-5px);
+    opacity: 1;
+  }
+}
+
+/* ERROR */
+
+.caregiver-error {
+  margin: 0 20px 12px;
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #f2b7b7;
+  border-radius: 9px;
+  background: #fff1f1;
+  color: #a52c2c;
+}
+
+.caregiver-error p {
+  flex: 1;
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.caregiver-error button {
+  border: none;
+  background: transparent;
+  color: #a52c2c;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* INPUT */
+
+.caregiver-input-area {
+  display: flex;
+  gap: 12px;
+  padding: 17px 20px 8px;
+  border-top: 1px solid var(--border, #e1e7ef);
+}
+
+.caregiver-input-area input {
+  flex: 1;
+  min-width: 0;
+  height: 48px;
+  padding: 0 16px;
+  border: 1px solid var(--border, #dce3ed);
+  border-radius: 10px;
+  outline: none;
+  background: var(--bg, #f8fafc);
+  color: var(--text, #243047);
+  font-size: 14px;
+}
+
+.caregiver-input-area input:focus {
+  border-color: #4385d7;
+  box-shadow: 0 0 0 3px rgba(67, 133, 215, 0.1);
+}
+
+.caregiver-input-area input:disabled {
+  opacity: 0.6;
+}
+
+.caregiver-input-area button {
+  min-width: 105px;
+  height: 48px;
+  padding: 0 18px;
+  border: none;
+  border-radius: 10px;
+  background: #3478cf;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.caregiver-input-area button:hover:not(:disabled) {
+  background: #225fae;
+}
+
+.caregiver-input-area button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.caregiver-input-hint {
+  margin: 0;
+  padding: 0 20px 14px;
+  text-align: center;
+  font-size: 11px;
+  color: var(--muted, #8a95a5);
+}
+
+/* DISCLAIMER */
+
+.caregiver-disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 20px;
+  padding: 16px;
+  border: 1px solid #e4d9ad;
+  border-radius: 11px;
+  background: #fff9e9;
+  color: #786329;
+}
+
+.caregiver-disclaimer span {
+  font-size: 19px;
+}
+
+.caregiver-disclaimer p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* DARK THEME */
+
+[data-theme="dark"] .caregiver-page {
+  background: var(--bg, #111827);
+  color: var(--text, #f1f5f9);
+}
+
+[data-theme="dark"] .caregiver-header,
+[data-theme="dark"] .caregiver-chat-box,
+[data-theme="dark"] .caregiver-suggestion-btn {
+  background: var(--card-bg, #1f2937);
+  border-color: var(--border, #374151);
+}
+
+[data-theme="dark"] .caregiver-brand h1,
+[data-theme="dark"] .caregiver-welcome h2,
+[data-theme="dark"] .caregiver-suggestions h3,
+[data-theme="dark"] .caregiver-chat-heading strong,
+[data-theme="dark"] .caregiver-suggestion-btn {
+  color: var(--text, #f1f5f9);
+}
+
+[data-theme="dark"] .caregiver-message-body p,
+[data-theme="dark"] .caregiver-typing {
+  background: #26374e;
+  color: #e2eaf6;
+}
+
+[data-theme="dark"] .caregiver-user-message .caregiver-message-body p {
+  background: #204332;
+  color: #e2f7e9;
+}
+
+[data-theme="dark"] .caregiver-input-area input {
+  background: #111827;
+  border-color: #374151;
+  color: #f1f5f9;
+}
+
+[data-theme="dark"] .caregiver-back-btn {
+  background: #243b5b;
+  color: #c5ddff;
+}
+
+[data-theme="dark"] .caregiver-clear-btn {
+  color: #d1d5db;
+  border-color: #374151;
+}
+
+[data-theme="dark"] .caregiver-suggestion-btn:hover:not(:disabled) {
+  background: #26374e;
+}
+
+[data-theme="dark"] .caregiver-disclaimer {
+  background: #3b3420;
+  border-color: #66572c;
+  color: #f4dda0;
+}
+
+[data-theme="dark"] .caregiver-error {
+  background: #442626;
+  border-color: #754040;
+  color: #ffbcbc;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
+  .caregiver-header {
+    flex-wrap: wrap;
+    padding: 14px 4%;
+  }
+
+  .caregiver-brand {
+    order: -1;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .caregiver-brand h1 {
+    font-size: 18px;
+  }
+
+  .caregiver-back-btn,
+  .caregiver-clear-btn {
+    font-size: 12px;
+    padding: 10px;
+  }
+
+  .caregiver-main {
+    width: 94%;
+    margin-top: 20px;
+  }
+
+  .caregiver-welcome h2 {
+    font-size: 22px;
+  }
+
+  .caregiver-suggestion-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .caregiver-messages {
+    padding: 16px 12px;
+    min-height: 250px;
+  }
+
+  .caregiver-message {
+    max-width: 96%;
+  }
+
+  .caregiver-input-area {
+    padding: 12px;
+    gap: 7px;
+  }
+
+  .caregiver-input-area input {
+    font-size: 12px;
+    padding: 0 10px;
+  }
+
+  .caregiver-input-area button {
+    min-width: 75px;
+    padding: 0 10px;
+    font-size: 12px;
+  }
+}

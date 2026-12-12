@@ -1,0 +1,358 @@
+
+/* =====================================
+   ATTENTION TRAINING - GLOBAL THEME
+===================================== */
+
+.attention-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 30px;
+  color: var(--text-primary);
+  background: var(--bg-primary);
+  font-family: 'Inter', sans-serif;
+  box-sizing: border-box;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* HEADER */
+
+.attention-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+  margin-bottom: 28px;
+}
+
+.attention-back {
+  padding: 11px 18px;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  background: var(--card-bg);
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.attention-back:hover {
+  background: var(--bg-secondary);
+}
+
+.attention-tag {
+  color: var(--primary-color);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.attention-header h1 {
+  font-size: 30px;
+  margin: 7px 0;
+  color: var(--text-primary);
+}
+
+.attention-header p {
+  color: var(--text-secondary);
+}
+
+/* STATISTICS */
+
+.attention-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.attention-stat {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: var(--card-bg);
+  color: var(--text-primary);
+  padding: 20px;
+  border-radius: 15px;
+  border: 1px solid var(--border-color);
+  transition: 0.3s;
+}
+
+.attention-stat > span {
+  font-size: 30px;
+}
+
+.attention-stat small {
+  color: var(--text-secondary);
+}
+
+.attention-stat h2 {
+  margin: 5px 0 0;
+  font-size: 24px;
+  color: var(--text-primary);
+}
+
+/* GAME TABS */
+
+.attention-game-tabs,
+.attention-level {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.attention-game-tabs button,
+.attention-level button {
+  padding: 12px 20px;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  background: var(--card-bg);
+  color: var(--text-primary);
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.attention-game-tabs button:hover,
+.attention-level button:hover {
+  border-color: var(--primary-color);
+}
+
+.attention-game-tabs button.active,
+.attention-level button.selected {
+  background: var(--primary-color);
+  color: var(--button-text);
+  border-color: var(--primary-color);
+}
+
+.attention-level {
+  align-items: center;
+}
+
+.attention-level label {
+  font-weight: 700;
+  margin-right: 5px;
+  color: var(--text-primary);
+}
+
+/* MAIN GAME BOARD */
+
+.attention-board {
+  background: var(--card-bg);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  padding: 35px;
+  min-height: 400px;
+  text-align: center;
+  box-shadow: 0 8px 25px var(--shadow-color);
+  transition: 0.3s;
+}
+
+/* GAME INTRO AND RESULTS */
+
+.attention-intro,
+.attention-result {
+  padding: 25px 10px;
+}
+
+.attention-big-icon {
+  font-size: 65px;
+}
+
+.attention-intro h2,
+.attention-result h2 {
+  margin: 15px 0;
+  color: var(--text-primary);
+}
+
+.attention-intro p,
+.attention-result p {
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* START BUTTON */
+
+.attention-start {
+  background: var(--primary-color);
+  color: var(--button-text);
+  border: none;
+  padding: 14px 30px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: 0.2s;
+}
+
+.attention-start:hover {
+  background: var(--primary-hover);
+  transform: translateY(-2px);
+}
+
+/* GAME INSTRUCTIONS */
+
+.attention-instruction {
+  font-size: 23px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: var(--text-primary);
+}
+
+.attention-instruction strong {
+  color: var(--primary-color);
+  font-size: 35px;
+  margin-left: 8px;
+}
+
+/* GAME GRID */
+
+.attention-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(45px, 75px));
+  justify-content: center;
+  gap: 12px;
+  margin: 20px auto;
+}
+
+.attention-cell {
+  aspect-ratio: 1;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  font-size: 28px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.attention-cell:hover {
+  background: var(--primary-color);
+  border-color: var(--primary-color);
+  color: white;
+  transform: scale(1.05);
+}
+
+.attention-cell.chosen {
+  background: var(--bg-secondary);
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+  opacity: 0.7;
+  cursor: default;
+}
+
+.attention-cell:disabled {
+  cursor: default;
+}
+
+/* FEEDBACK */
+
+.attention-feedback {
+  min-height: 25px;
+  color: var(--primary-color);
+  font-weight: 700;
+}
+
+/* FINISH BUTTON */
+
+.attention-stop {
+  margin-top: 12px;
+  padding: 11px 24px;
+  border: 1px solid var(--border-color);
+  border-radius: 9px;
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.attention-stop:hover {
+  background: var(--primary-color);
+  color: white;
+}
+
+/* RESULT SECTION */
+
+.attention-result-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.attention-result-grid > div {
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  padding: 18px 8px;
+  border-radius: 12px;
+}
+
+.attention-result-grid small {
+  color: var(--text-secondary);
+}
+
+.attention-result-grid h2 {
+  color: var(--primary-color);
+}
+
+/* DAILY TIP */
+
+.attention-tip {
+  background: var(--card-bg);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  padding: 18px;
+  border-radius: 12px;
+  margin-top: 22px;
+  line-height: 1.6;
+  transition: 0.3s;
+}
+
+/* ACCESSIBILITY */
+
+.attention-page button:focus-visible {
+  outline: 3px solid var(--primary-color);
+  outline-offset: 3px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 650px) {
+
+  .attention-page {
+    padding: 15px;
+  }
+
+  .attention-header {
+    gap: 12px;
+  }
+
+  .attention-header h1 {
+    font-size: 23px;
+  }
+
+  .attention-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .attention-board {
+    padding: 20px 10px;
+  }
+
+  .attention-grid {
+    grid-template-columns: repeat(4, minmax(40px, 60px));
+    gap: 8px;
+  }
+
+  .attention-cell {
+    font-size: 23px;
+  }
+
+  .attention-result-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .attention-instruction {
+    font-size: 19px;
+  }
+}

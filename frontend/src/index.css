@@ -1,0 +1,89 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+}
+
+/* LIGHT THEME */
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  --bg-primary: #f4f7fa;
+  --bg-secondary: #eef4f5;
+  --card-bg: #ffffff;
+
+  --text-primary: #243447;
+  --text-secondary: #718096;
+
+  --border-color: #e3e8ee;
+
+  --primary-color: #238f7a;
+  --primary-hover: #187460;
+
+  --button-text: #ffffff;
+  --input-bg: #ffffff;
+  --shadow-color: rgba(30, 50, 70, 0.08);
+}
+
+/* DARK THEME */
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg-primary: #121a24;
+  --bg-secondary: #1d2938;
+  --card-bg: #202d3d;
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #b0bdcc;
+
+  --border-color: #37485b;
+
+  --primary-color: #42bda2;
+  --primary-hover: #299b83;
+
+  --button-text: #ffffff;
+  --input-bg: #263548;
+  --shadow-color: rgba(0, 0, 0, 0.25);
+}
+
+/* GLOBAL APPLICATION THEME */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+.app-shell {
+  min-height: 100vh;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
